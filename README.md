@@ -18,6 +18,8 @@ Ward-Beck Systems M470A, 1977|10. Wiki page: [M470A on WBSps.ca](https://wardbec
 
 **For sale:** [4 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M470A - Input Module.pdf](MANUALS/1977%20-%20M470A%20-%20Input%20Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
